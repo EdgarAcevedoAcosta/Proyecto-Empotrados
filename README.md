@@ -1,4 +1,4 @@
-# Vigía — Sistema de monitoreo de temperatura
+# Sistema de monitoreo de temperatura
 
 Este es un proyecto donde la finalidad es poder monitorear la temperatura que tiene un objeto donde el programa de Python se encarga de recopilar la información que el ESP32 (el Circuito) mande a una base de, el ESP32 manda información del sensor de Flama que es el que va a mandar el estado de alerta o normal, el sensor de temperatura manda la temperatura actual. Mientras que el botón, el led y el zumbador no mandan información, porque solo son para cambiar estados, pero dentro del circuito. La parte de java es para conectar la información que manda el código de Python a la base de datos sea implementada a una API REST desarrollada con Spring Boot. Con una interfaz web desarrollada con React y Vite. Estas dos últimas partes trabajan juntas: la interfaz consulta periódicamente a la API y la página web presenta las lecturas y alertas guardadas en MySQL.
 
