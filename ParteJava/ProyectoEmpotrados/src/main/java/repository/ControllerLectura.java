@@ -21,7 +21,7 @@ public class ControllerLectura {
         this.service = service;
     }
 
-    @GetMapping("")
+    @GetMapping("/api/lecturas")
     public List<LecturaEnty> listar() {
 
         return service.obtenerTodas();
