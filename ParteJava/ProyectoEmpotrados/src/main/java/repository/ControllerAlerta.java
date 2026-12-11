@@ -20,7 +20,7 @@ public class ControllerAlerta {
         this.service = service;
     }
     
-    @GetMapping("")
+    @GetMapping(/api/alertas"")
     public List<Alerta> listar() {
 
         return service.obtenerTodas();
