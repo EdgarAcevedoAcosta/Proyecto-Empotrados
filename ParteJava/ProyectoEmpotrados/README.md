@@ -115,19 +115,6 @@ http://localhost:3000/alertas
 }
 ```
 
-## Diferencia con el FrontEnd
-
-Los servicios React actuales solicitan las rutas `/api/lecturas`,
-`/api/lecturas/ultima` y `/api/alertas`. Los controladores Spring actuales no
-incluyen el prefijo `/api`.
-
-Debe alinearse una de las siguientes opciones:
-
-1. Cambiar los controladores a `@RequestMapping("/api/lecturas")` y
-   `@RequestMapping("/api/alertas")`.
-2. Cambiar los servicios React para usar `/lecturas`, `/lecturas/ultima` y
-   `/alertas`.
-
 
 ## Compilación
 
