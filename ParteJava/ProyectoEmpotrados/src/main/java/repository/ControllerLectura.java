@@ -13,7 +13,7 @@ import org.springframework.web.bind.annotation.*;
  * @author edgar
  */
 @RestController
-@RequestMapping("lecturas")
+@RequestMapping("/api/lecturas")
 public class ControllerLectura {
     private final LecturaService service;
 
@@ -27,7 +27,7 @@ public class ControllerLectura {
         return service.obtenerTodas();
     }
 
-    @GetMapping("/ultima")
+    @GetMapping("/api/lecturas/ultima")
     public LecturaEnty ultima() {
 
         return service.obtenerUltima();
