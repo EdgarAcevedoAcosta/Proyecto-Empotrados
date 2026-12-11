@@ -1,13 +1,25 @@
 # Vigía — Sistema de monitoreo de temperatura
 
-Monorepositorio compuesto por una API REST desarrollada con Spring Boot y una
-interfaz web desarrollada con React y Vite. Los dos proyectos trabajan juntos:
-la interfaz consulta periódicamente a la API y presenta las lecturas y alertas
-guardadas en MySQL.
+Este es un proyecto donde la finalidad es poder monitorear la temperatura que tiene un objeto donde el programa de Python se encarga de recopilar la información que el ESP32 (el Circuito) mande a una base de, el ESP32 manda información del sensor de Flama que es el que va a mandar el estado de alerta o normal, el sensor de temperatura manda la temperatura actual. Mientras que el botón, el led y el zumbador no mandan información, porque solo son para cambiar estados, pero dentro del circuito. La parte de java es para conectar la información que manda el código de Python a la base de datos sea implementada a una API REST desarrollada con Spring Boot. Con una interfaz web desarrollada con React y Vite. Estas dos últimas partes trabajan juntas: la interfaz consulta periódicamente a la API y la página web presenta las lecturas y alertas guardadas en MySQL.
 
 ## Arquitectura
 
 ```text
+Subes código al ESP32
+        |
+        v
+Desconectas Arduino IDE
+        |
+        v
+Ejecutas Python
+        |
+        v
+Python recibe datos
+        |
+        v
+Guarda en MySQL
+        |
+        v
 Sensor o proceso externo
         |
         v
@@ -56,7 +68,7 @@ La API está configurada en `application.yml` para usar:
 - Puerto del servidor: `3000`
 - Base de datos: `sistema_incendios`
 - Usuario: `root`
-- Contraseña: definida localmente en `application.yml`
+- Contraseña: definida localmente en `application.yml` la tienes que modificar para que te funcione
 
 Antes de iniciar, crea la base de datos y las tablas compatibles con los
 modelos JPA:
@@ -116,7 +128,7 @@ Abre la URL que indique Vite, normalmente `http://localhost:5173`.
 Para apuntar el FrontEnd a otro equipo o dirección:
 
 ```env
-VITE_API_URL=http://192.168.1.77:3000
+VITE_API_URL=http://localhost:3000
 ```
 
 ## Desarrollo y validación
