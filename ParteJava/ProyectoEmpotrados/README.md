@@ -24,11 +24,11 @@ spring:
   datasource:
     url: jdbc:mysql://localhost:3306/sistema_incendios
     username: root
-    password: 2602
+    password: ****
 ```
 
 Antes de iniciar, configura un usuario y una contraseña apropiados para tu
-entorno. No uses credenciales reales en repositorios compartidos.
+entorno. 
 
 ## Base de datos
 
@@ -128,8 +128,6 @@ Debe alinearse una de las siguientes opciones:
 2. Cambiar los servicios React para usar `/lecturas`, `/lecturas/ultima` y
    `/alertas`.
 
-El proyecto también debe habilitar CORS en los controladores o en una
-configuración global si el navegador accede desde otro origen.
 
 ## Compilación
 
