@@ -13,7 +13,7 @@ import org.springframework.web.bind.annotation.*;
  * @author edgar
  */
 @RestController
-@RequestMapping("alertas")
+@RequestMapping("/api/alertas")
 public class ControllerAlerta {
     private final AlertaService service;
     public ControllerAlerta(AlertaService service) {
