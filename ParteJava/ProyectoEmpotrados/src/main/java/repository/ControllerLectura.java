@@ -1,0 +1,35 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
+ */
+package repository;
+
+import java.util.List;
+import model.LecturaEnty;
+import org.springframework.web.bind.annotation.*;
+
+/**
+ *
+ * @author edgar
+ */
+@RestController
+@RequestMapping("lecturas")
+public class ControllerLectura {
+    private final LecturaService service;
+
+    public ControllerLectura(LecturaService service) {
+        this.service = service;
+    }
+
+    @GetMapping("")
+    public List<LecturaEnty> listar() {
+
+        return service.obtenerTodas();
+    }
+
+    @GetMapping("/ultima")
+    public LecturaEnty ultima() {
+
+        return service.obtenerUltima();
+    }
+}

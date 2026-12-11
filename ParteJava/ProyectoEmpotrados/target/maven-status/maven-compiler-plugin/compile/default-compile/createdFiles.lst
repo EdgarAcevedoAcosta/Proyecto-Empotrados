@@ -1,0 +1,9 @@
+model\LecturaEnty.class
+repository\AlertaService.class
+repository\ControllerAlerta.class
+repository\LecturaService.class
+model\Alerta.class
+repository\AlertaRepository.class
+com\mycompany\proyectoempotrados\ProyectoEmpotrados.class
+repository\ControllerLectura.class
+repository\LecturaRepository.class
